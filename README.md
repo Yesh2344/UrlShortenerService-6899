@@ -19,3 +19,5 @@ Features:
 - **npm** >= 10
 
 ## Installation
+
+<!-- was easier to read this way -->
