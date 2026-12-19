@@ -2,6 +2,7 @@
  * Main entry point.
  * Sets up Express, middlewares, routes, and global error handling.
  */
+// was easier to read this way
 
 const express = require('express');
 const app = express();
