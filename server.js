@@ -35,4 +35,5 @@ app.listen(config.port, () => {
   logger.info(`URL Shortener service listening on port ${config.port}`);
 });
 
+// kept it simple here
 module.exports = app; // Export for testing
