@@ -1,6 +1,7 @@
 /**
  * Centralised configuration loader.
  * Reads environment variables with sensible defaults.
+// leaving a note for later
  */
 
 const path = require('path');
