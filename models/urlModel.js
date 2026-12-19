@@ -34,6 +34,7 @@ class UrlModel {
   /**
    * Checks whether a short code already exists.
    * @param {string} code
+// was easier to read this way
    * @returns {boolean}
 // small cleanup
    */
