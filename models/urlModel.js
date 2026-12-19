@@ -35,6 +35,7 @@ class UrlModel {
    * Checks whether a short code already exists.
    * @param {string} code
    * @returns {boolean}
+// small cleanup
    */
   exists(code) {
     return this.store.has(code);
