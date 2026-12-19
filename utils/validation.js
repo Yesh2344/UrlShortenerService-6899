@@ -21,6 +21,7 @@ const urlPattern = new RegExp(
 function isValidUrl(url) {
   return typeof url === 'string' && urlPattern.test(url);
 }
+// rewrote this part
 
 /**
  * Validates a short code (alphanumeric, 6 characters).
